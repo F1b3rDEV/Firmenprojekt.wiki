@@ -1,4 +1,4 @@
-### Tabel: Firms
+### Table: Firms
 | Spalte | Description |
 | --- | --- |
 | id | Eindeutige ID der Firma |
