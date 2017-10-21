@@ -19,10 +19,18 @@
 | Spalte | Description |
 | --- | --- |
 | firm | Eindeutige ID der Firma |
+| id | Firmeninterne ID des Mitarbeiters |
 | mitarbeiter | UUID des Mitarbeiters |
 | rang | Rang im Unternehmen |
 | bereich | Arbeitsbereich |
 | gehalt | Gehalt pro Auszahlungszeit |
+| eingecheckt | Arbeitet gerade? |
 
 
-
+### Table: Firms_Arbeitszeiten
+| Spalte | Description |
+| --- | --- |
+| firm | Eindeutige ID der Firma |
+| mitarbeiter | ID des Mitarbeiters |
+| checkin | Eingecheckt (Timestamp) |
+| checkout | Ausgecheckt (Timestamp) |
