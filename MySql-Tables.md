@@ -1,4 +1,5 @@
-| Coloum Name | Description |
+### Tabel: Firms
+| Spalte | Description |
 | --- | --- |
 | id | Eindeutige ID der Firma |
 | name | Name der Firma |
