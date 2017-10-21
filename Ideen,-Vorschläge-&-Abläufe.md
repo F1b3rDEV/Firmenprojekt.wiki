@@ -1,1 +1,5 @@
-# Hier folgen alle Ideen
+-> Registrierung von Firmen bei Gewerbeämtern
+ -> Firmen können Arbeiter einstellen. --> Gui für Tägliches Gehalt, Arbeitszeit, Bereich
+-> Firmen können an Werbetafeln/Plakaten werben (Werbeagentur)
+-> Arbeiter werden, sobald sie ihre Arbeit nicht erbringen, automatisch gemeldet.
+-> Firmenleiter/Höhergestellte Mitarbeiter können Liste von Arbeitern aufrufen und Bezahlung/Aufgabe/etc. ändern
