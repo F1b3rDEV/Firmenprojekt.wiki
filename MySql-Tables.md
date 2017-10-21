@@ -21,6 +21,7 @@
 | firm | Eindeutige ID der Firma |
 | mitarbeiter | UUID des Mitarbeiters |
 | rang | Rang im Unternehmen |
+| bereich | Arbeitsbereich |
 | gehalt | Gehalt pro Auszahlungszeit |
 
 
