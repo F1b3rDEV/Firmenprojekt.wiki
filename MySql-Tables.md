@@ -34,3 +34,14 @@
 | mitarbeiter | ID des Mitarbeiters |
 | checkin | Eingecheckt (Timestamp) |
 | checkout | Ausgecheckt (Timestamp) |
+
+
+### Table: Firms_Ränge
+| Spalte | Description |
+| --- | --- |
+| firm | Eindeutige ID der Firma |
+| rang | Name des Rangs (zB. Bereichsleiter) |
+| bezeichnung | Genaue Bezeichnung (zb. Bereichsleiter Müllentsorgung SC West) |
+| gehalt | Standartgehalt des Ranges |
+| permissions | Permissions als Array['SF.1', 'SF.2'] |
+| inherit | Untergeordneter Rang | 
