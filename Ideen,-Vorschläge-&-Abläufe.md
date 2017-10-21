@@ -4,5 +4,7 @@
 -> Arbeiter werden, sobald sie ihre Arbeit nicht erbringen, automatisch gemeldet. <br>
 -> Firmenleiter/Höhergestellte Mitarbeiter können Liste von Arbeitern aufrufen und Bezahlung/Aufgabe/etc. ändern <br>
 <br>
+***
+
 -> Firmen können vorgefertigte Jobs machen (zb. Gewerbeamt/Werbeargentur) oder einen eigenen Neuen Job ausüben,
 dieser wird in Kategorien angeordnet und sortiert
