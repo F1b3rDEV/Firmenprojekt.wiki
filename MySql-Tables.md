@@ -1,4 +1,4 @@
-| Tablename | Description |
+| Coloum Name | Description |
 | --- | --- |
 | id | Eindeutige ID der Firma |
 | name | Name der Firma |
