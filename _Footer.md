@@ -1,2 +1,2 @@
 
-<center>## SultexFirms | Deine Firmenlösung basierend auf SultexBanks</center>
+## <center>SultexFirms | Deine Firmenlösung basierend auf SultexBanks</center>
